@@ -4,7 +4,7 @@ import assert from 'assert';
 import http from 'http';
 import stream from 'stream';
 import axios from '../../../index.js';
-import estimate from '../../../lib/helpers/estimateDataURLDecodedBytes.js';
+import { estimateDataURLBufferAllocation as estimate } from '../../../lib/helpers/estimateDataURLDecodedBytes.js';
 
 async function withUploadServer(run) {
   var received = [];
